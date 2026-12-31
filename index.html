@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,17 +8,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Srinivas Silwer Photography</title>
 <meta name="description" content="Europe through my eyes, photographs by Srinivas Silwer.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Rozha+One&display=swap">
+<link rel="preload" href="ubuntu.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Ubuntu;src:url(ubuntu.woff2) format("woff2");font-weight:400;font-display:swap}
 :root{color-scheme:dark;--bg:#07282d;--deep:#041c20;--ink:#f1f6f3;--soft:#b3cbc8;--rose:#ff9d85}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Ubuntu,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Ubuntu,system-ui,sans-serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
 h2{font-size:clamp(30px,4.4vw,46px)}
 p{margin:0;max-width:62ch}img{display:block;max-width:100%}
-a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+b,strong{font-weight:400}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--rose);outline-offset:3px}
 .band{padding:clamp(40px,6vw,84px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -25,12 +28,12 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:6px max(5vw,18px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
 nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-nav b{font:400 22px "Rozha One",Georgia,serif}nav span{display:flex;gap:22px}nav span a:hover{color:var(--rose)}
+nav b{font:400 22px Ubuntu,system-ui,sans-serif}nav span{display:flex;gap:22px}nav span a:hover{color:var(--rose)}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,9fr);align-items:stretch}
 .hero div{padding:32px 3vw 32px max(5vw,18px);display:flex;flex-direction:column;justify-content:center;gap:18px}
 .hero h1{font-size:clamp(38px,4.6vw,64px);line-height:1.2}
 .hero p{color:var(--soft);font-size:19px}
-.hero .go{align-self:flex-start;background:var(--rose);color:#2b0d06;font-weight:700;text-decoration:none;padding:12px 24px;border-radius:3px}
+.hero .go{align-self:flex-start;background:var(--rose);color:#2b0d06;text-decoration:none;padding:12px 24px;border-radius:3px}
 .hero img{width:100%;height:auto}
 @media(max-width:860px){.hero{display:flex;flex-direction:column-reverse}.hero div{padding:28px 18px 40px}}
 @media(max-width:420px){nav span{gap:16px}nav b{font-size:20px}}
@@ -50,7 +53,7 @@ nav b{font:400 22px "Rozha One",Georgia,serif}nav span{display:flex;gap:22px}nav
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
 .tabs button{background:none;border:1px solid #2f5a5f;border-radius:3px;min-height:44px;padding:6px 16px}
 .tabs button:hover{border-color:var(--rose)}
-.tabs button[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#2b0d06;font-weight:700}
+.tabs button[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#2b0d06}
 .wall{display:flex;flex-wrap:wrap;gap:10px}.wall::after{content:"";flex:100 1 0}
 .wall a{position:relative;display:block;flex:var(--r) 1 calc(var(--r)*var(--h));aspect-ratio:var(--r);max-width:calc(var(--r)*var(--h)*1.7);text-decoration:none;--h:235px}
 .wall img{width:100%;height:100%}
@@ -78,19 +81,25 @@ nav b{font:400 22px "Rozha One",Georgia,serif}nav span{display:flex;gap:22px}nav
 
 <style>
 #about{background:#ff9d85;color:#2b0d06}
-#about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
-#about h2{grid-column:1/-1}#about p+p{margin-top:14px}
-#about ul{grid-column:1/-1;list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+#about .in{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(28px,5vw,72px)}
+#about .me{flex:0 1 380px;width:100%;height:auto;border-radius:3px}
+#about .txt{flex:1 1 420px}#about .bio{max-width:62ch;margin:20px 0 28px;font-size:19px}#about .bio p+p{margin-top:14px}
+#about ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 #about li a{display:inline-flex;align-items:center;min-height:46px;padding:6px 20px;background:#2b0d06;color:#fff3ef;text-decoration:none;border-radius:3px}
 #about li a:hover{background:#4a1a0e}#about :focus-visible{outline-color:#2b0d06}
-@media(max-width:700px){#about .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){#about .txt{flex-basis:100%}}
 footer{background:var(--deep);padding:26px max(5vw,18px);color:var(--soft)}
 </style>
 <section class="band" id="about"><div class="in">
+<img class="me" src="me.jpg" alt="Srinivas Silwer" onerror="this.remove()">
+<div class="txt">
 <h2>From Latur to the Netherlands</h2>
-<div><p>I'm Srini, from Latur district in Maharashtra, India. The Netherlands is my second home.</p></div>
-<div><p>My camera comes along wherever I go in Europe. This is where I share the places, the people and the little moments with everyone back home.</p></div>
+<div class="bio">
+<p>I'm Srini, from Latur district in Maharashtra, India. The Netherlands is my second home.</p>
+<p>My camera comes along wherever I go in Europe. This is where I share the places, the people and the little moments with everyone back home.</p>
+</div>
 <ul><li><a href="https://www.facebook.com/profile.php?id=61596858819863">Srini in Europe on Facebook</a></li><li><a href="https://www.instagram.com/imsrini12/">Instagram</a></li><li><a href="https://www.threads.com/@imsrini12">Threads</a></li><li><a href="https://x.com/Im_Sriini">X</a></li></ul>
+</div>
 </div></section>
 <footer>Srinivas Silwer Photography</footer>
 
@@ -104,14 +113,15 @@ dialog::backdrop{background:var(--deep)}
 .view h3{font-size:28px}.view .en{color:var(--soft);font-size:19px}
 .view div{display:flex;gap:8px;margin-top:10px}
 .view button{min-height:46px;padding:6px 18px;background:none;border:1px solid #2f5a5f;border-radius:3px}.view button:hover{border-color:var(--rose)}
-#shut{position:fixed;top:14px;right:18px;background:var(--rose);border-color:var(--rose);color:#2b0d06;font-weight:700;z-index:2}
+#shut{position:fixed;top:14px;right:18px;background:var(--rose);border-color:var(--rose);color:#2b0d06;z-index:2}
 @media(max-width:860px){.view{display:block}.view figure{height:auto;position:static;padding:72px 0 0}.view img{max-height:72vh}.view aside{padding:20px 18px 36px}}
 </style>
 <dialog id="box" aria-labelledby="bt"><div class="view"><figure><img id="bi" alt=""></figure><aside><h3 id="bt"></h3><p id="be" class="en"></p><div><button id="prev">Previous</button><button id="next">Next</button></div><button id="shut">Close</button></aside></div></dialog>
 
 <script>
 {
-/* To add a photo: put name.jpg and name-s.jpg in img/, then add one line here.
+/* New photos: upload them to the photos folder, named "Country - Place - Caption.jpg".
+   They appear on the site by themselves. The rows below are the first 33 photos:
    [file name, country, place, caption, width divided by height if not 1.5] */
 const P=[
 ['canal','Italy','Venice','The lamps come on and the canal turns to gold.'],
@@ -148,17 +158,24 @@ const P=[
 ['seedlings','Quiet moments','Seedlings','Childhood, or a seed stepping into its next phase. All it asks for is a little sun and a gentle shower of water.'],
 ['eve','Quiet moments','Christmas Eve','A row of strangers, a string of little lights, and everyone watching the same sky turn gold.']
 ];
+const N={{ site.static_files | where_exp:"f","f.path contains '/photos/'" | map:"path" | jsonify }};
+N.filter(u=>/\.(jpe?g|png|webp)$/i.test(u)).reverse().forEach(u=>{
+const f=u.split('/').pop().replace(/\.\w+$/,''),t=f.split(' - ').map(x=>x.trim());
+const [c,w,k]=t.length>2?[t[0],t[1],t.slice(2).join(' - ')]:t.length===2?[t[0],t[1],'']:['Quiet moments',f,''];
+P.unshift([f.toLowerCase().replace(/[^a-z0-9]+/g,'_'),c,w,k,1.5,u.split('/').map(encodeURIComponent).join('/')])});
+const src=(p,s='')=>p[5]||`img/${p[0]}${s}.jpg`;
 const $=i=>document.getElementById(i),at=n=>P.findIndex(p=>p[0]===n);
 const places=['All',...new Set(P.map(p=>p[1]).filter(c=>c!=='Quiet moments')),'Quiet moments'];
 let pick='All',list=P,cur=0;
 $('tabs').innerHTML=places.map(c=>`<button aria-pressed="${c==='All'}" data-c="${c}">${c}</button>`).join('');
 const wall=()=>{list=pick==='All'?P:P.filter(p=>p[1]===pick);
-$('wall').innerHTML=list.map(([n,c,w,,r=1.5])=>`<a href="#photo-${n}" style="--r:${r}"${r<1?' data-tall':''}><img loading="lazy" src="img/${n}-s.jpg" alt="${w}${c==='Quiet moments'?'':', '+c}"></a>`).join('')};
+$('wall').innerHTML=list.map(p=>{const [n,c,w,,r=1.5]=p;return `<a href="#photo-${n}" style="--r:${r}"${r<1?' data-tall':''}><img loading="lazy" src="${src(p,'-s')}" alt="${w}${c==='Quiet moments'?'':', '+c}"></a>`}).join('');
+$('wall').querySelectorAll('img').forEach((m,i)=>{if(list[i][5])m.onload=()=>{const r=m.naturalWidth/m.naturalHeight,a=m.parentNode;list[i][4]=r;a.style.setProperty('--r',r);if(r<1)a.dataset.tall=''}})};
 wall();
 $('tabs').onclick=e=>{const c=e.target.dataset.c;if(!c)return;pick=c;document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));wall()};
 $('tales').innerHTML=['dome','locks','bicycle','grandcanal'].map(n=>{const p=P[at(n)];return `<article><a href="#photo-${n}"><img loading="lazy" src="img/${n}.jpg" width="1800" height="1200" alt="${p[2]}"></a><div><h3>${p[2]}</h3><p class="en">${p[3]}</p></div></article>`}).join('');
 const box=$('box');
-const show=p=>{cur=p;$('bi').src=`img/${p[0]}.jpg`;$('bi').alt=p[2];$('bt').textContent=p[2]+(p[1]==='Quiet moments'?'':', '+p[1]);$('be').textContent=p[3];if(!box.open)box.showModal();box.scrollTop=0};
+const show=p=>{cur=p;$('bi').src=src(p);$('bi').alt=p[2];$('bt').textContent=p[2]+(p[1]==='Quiet moments'?'':', '+p[1]);$('be').textContent=p[3];if(!box.open)box.showModal();box.scrollTop=0};
 const route=()=>{const m=location.hash.match(/^#photo-(\w+)$/),i=m?at(m[1]):-1;if(i>-1){if(!list.includes(P[i]))list=P;show(P[i])}else if(box.open)box.close()};
 const step=d=>{const i=(list.indexOf(cur)+d+list.length)%list.length;history.replaceState(null,'','#photo-'+list[i][0]);show(list[i])};
 $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('shut').onclick=()=>box.close();

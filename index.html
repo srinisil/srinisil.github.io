@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Srinivas Silwer Photography</title>
+<meta name="description" content="Europe through my eyes, photographs by Srinivas Silwer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Rozha+One&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#07282d;--deep:#041c20;--ink:#f1f6f3;--soft:#b3cbc8;--rose:#ff9d85}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,46px)}
+p{margin:0;max-width:62ch}img{display:block;max-width:100%}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.band{padding:clamp(40px,6vw,84px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:6px max(5vw,18px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
+nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+nav b{font:400 22px "Rozha One",Georgia,serif}nav span{display:flex;gap:22px}nav span a:hover{color:var(--rose)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,9fr);align-items:stretch}
+.hero div{padding:32px 3vw 32px max(5vw,18px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.hero h1{font-size:clamp(38px,4.6vw,64px);line-height:1.2}
+.hero p{color:var(--soft);font-size:19px}
+.hero .go{align-self:flex-start;background:var(--rose);color:#2b0d06;font-weight:700;text-decoration:none;padding:12px 24px;border-radius:3px}
+.hero img{width:100%;height:auto}
+@media(max-width:860px){.hero{display:flex;flex-direction:column-reverse}.hero div{padding:28px 18px 40px}}
+@media(max-width:420px){nav span{gap:16px}nav b{font-size:20px}}
+</style>
+<nav aria-label="Main"><a href="#top"><b>Srinivas Silwer</b></a><span><a href="#photos">Photos</a><a href="#stories">Stories</a><a href="#about">About</a></span></nav>
+<header class="hero" id="top">
+<div>
+<h1>Europe through my eyes</h1>
+<p>Photographs by Srinivas Silwer, from Latur to the Netherlands.</p>
+<a class="go" href="#photos">See the photos</a>
+</div>
+<img src="img/canal.jpg" width="1800" height="1197" alt="A Venice canal in the evening, lamps lit, with a small bridge and a blue boat">
+</header>
+
+<style>
+#photos{background:var(--deep)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
+.tabs button{background:none;border:1px solid #2f5a5f;border-radius:3px;min-height:44px;padding:6px 16px}
+.tabs button:hover{border-color:var(--rose)}
+.tabs button[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#2b0d06;font-weight:700}
+.wall{display:flex;flex-wrap:wrap;gap:10px}.wall::after{content:"";flex:100 1 0}
+.wall a{position:relative;display:block;flex:var(--r) 1 calc(var(--r)*var(--h));aspect-ratio:var(--r);max-width:calc(var(--r)*var(--h)*1.7);text-decoration:none;--h:235px}
+.wall img{width:100%;height:100%}
+.wall a:hover img{filter:brightness(1.08)}
+@media(max-width:620px){.wall a{flex-basis:100%;max-width:100%}}
+</style>
+<section class="band" id="photos"><div class="in">
+<h2>Photos by place</h2>
+<div class="tabs" id="tabs" role="group" aria-label="Choose a place"></div>
+<div class="wall" id="wall"></div>
+</div></section>
+
+<style>
+#stories article{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(22px,4vw,56px);align-items:center;margin-top:clamp(36px,5vw,72px)}
+#stories article:nth-of-type(even)>a{order:2}#stories article:nth-of-type(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+#stories img{width:100%;height:auto}
+#stories h3{font-size:clamp(26px,3vw,36px);margin-bottom:14px}
+#stories .en{color:var(--soft);font-size:20px}
+@media(max-width:760px){#stories article,#stories article:nth-of-type(even){grid-template-columns:minmax(0,1fr)}#stories article:nth-of-type(even)>a{order:0}}
+</style>
+<section class="band" id="stories"><div class="in">
+<h2>Stories</h2>
+<div id="tales"></div>
+</div></section>
+
+<style>
+#about{background:#ff9d85;color:#2b0d06}
+#about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+#about h2{grid-column:1/-1}#about p+p{margin-top:14px}
+#about ul{grid-column:1/-1;list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+#about li a{display:inline-flex;align-items:center;min-height:46px;padding:6px 20px;background:#2b0d06;color:#fff3ef;text-decoration:none;border-radius:3px}
+#about li a:hover{background:#4a1a0e}#about :focus-visible{outline-color:#2b0d06}
+@media(max-width:700px){#about .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--deep);padding:26px max(5vw,18px);color:var(--soft)}
+</style>
+<section class="band" id="about"><div class="in">
+<h2>From Latur to the Netherlands</h2>
+<div><p>I'm Srini, from Latur district in Maharashtra, India. The Netherlands is my second home.</p></div>
+<div><p>My camera comes along wherever I go in Europe. This is where I share the places, the people and the little moments with everyone back home.</p></div>
+<ul><li><a href="https://www.facebook.com/profile.php?id=61596858819863">Srini in Europe on Facebook</a></li><li><a href="https://www.instagram.com/imsrini12/">Instagram</a></li><li><a href="https://www.threads.com/@imsrini12">Threads</a></li><li><a href="https://x.com/Im_Sriini">X</a></li></ul>
+</div></section>
+<footer>Srinivas Silwer Photography</footer>
+
+<style>
+dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:var(--deep);color:var(--ink);overflow:auto}
+dialog::backdrop{background:var(--deep)}
+.view{min-height:100%;display:grid;grid-template-columns:minmax(0,1fr) 340px}
+.view figure{margin:0;display:grid;place-items:center;padding:16px;height:100vh;height:100dvh;position:sticky;top:0}
+.view img{max-width:100%;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);width:auto;height:auto}
+.view aside{padding:76px 26px 28px 10px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.view h3{font-size:28px}.view .en{color:var(--soft);font-size:19px}
+.view div{display:flex;gap:8px;margin-top:10px}
+.view button{min-height:46px;padding:6px 18px;background:none;border:1px solid #2f5a5f;border-radius:3px}.view button:hover{border-color:var(--rose)}
+#shut{position:fixed;top:14px;right:18px;background:var(--rose);border-color:var(--rose);color:#2b0d06;font-weight:700;z-index:2}
+@media(max-width:860px){.view{display:block}.view figure{height:auto;position:static;padding:72px 0 0}.view img{max-height:72vh}.view aside{padding:20px 18px 36px}}
+</style>
+<dialog id="box" aria-labelledby="bt"><div class="view"><figure><img id="bi" alt=""></figure><aside><h3 id="bt"></h3><p id="be" class="en"></p><div><button id="prev">Previous</button><button id="next">Next</button></div><button id="shut">Close</button></aside></div></dialog>
+
+<script>
+{
+/* To add a photo: put name.jpg and name-s.jpg in img/, then add one line here.
+   [file name, country, place, caption, width divided by height if not 1.5] */
+const P=[
+['canal','Italy','Venice','The lamps come on and the canal turns to gold.'],
+['dome','Italy',"Sant'Agnese in Agone, Rome",'Gold, stone and painted sky, all rising in quiet circles towards the light.'],
+['locks','Germany','Hohenzollern Bridge, Cologne',"Every lock on this bridge is somebody's wish. Names, dates, little hearts, and the key long gone."],
+['eiffel','France','Paris','Eleven at night in Paris, and nobody wants to go home.',.665],
+['gondola','Italy','Venice','Last light in Venice, and one gondola slipping home between the walls.'],
+['bubbles','Netherlands','Dam Square, Amsterdam','Two sticks, a bit of string and a bucket of soap. She was filling the air with rainbows.'],
+['jungfrau','Switzerland','Jungfrau region','Snow, rock and a deep blue sky. Up here the mountains do all the talking.',1.333],
+['seagull','Italy','Naples','He had the best sea view in Naples and plenty to say about it.'],
+['castle','Czech Republic','Prague','Castle on the hill, Charles Bridge at its feet, and the river taking its time between them.'],
+['tram','Germany','Freiburg','The last of the evening sun found the Number 2 tram and turned it to gold.'],
+['bicycle','Netherlands','Utrecht','Silence speaks for itself.'],
+['rhine','Germany','Cologne','The Rhine, the bridge and the cathedral. All of Cologne in one frame.'],
+['lion','Hungary','Chain Bridge, Budapest','He has the best seat in Budapest, and he never looks impressed.'],
+['glass','Czech Republic','St. Vitus Cathedral, Prague','The sun came through the glass and painted the old stone red, gold and violet.'],
+['flamingo','Belgium','Antwerp Zoo','It held the pose, a drop of water still on its beak.'],
+['grandcanal','Italy','Grand Canal, Venice','Heavy clouds above, dinner lights below, and the Number 1 boat gliding down the middle of it all.'],
+['bell','Netherlands','Amsterdam','A well-worn bell, a quiet canal and low sun on the water.'],
+['waterfall','Germany','Black Forest','The water was in a hurry and the moss was loving it.',1.634],
+['birds','Netherlands','Dam Square, Amsterdam','A ring of lights and an empty sky. Then the whole square seemed to take off.'],
+['camel','Belgium','Antwerp Zoo','The camel and his rider, keeping watch long after everyone has gone home.'],
+['boats','Italy',"Castel dell'Ovo, Naples",'A gap in the old castle wall, little wooden boats and clear water.'],
+['mass','Germany','Cologne Cathedral','Evening Mass. Stone, candlelight and two red robes in the aisle.'],
+['trdelnik','Czech Republic','Prague','Trdelník, golden and crackling with sugar. You smell it long before you see it.'],
+['train','Germany','Black Forest','The footpath ran right alongside the railway, and this big red double-decker rolled past.'],
+['flowers','Netherlands','Amsterdam','Hundreds of little white flowers hanging upside down, and the sun picking out only a few.'],
+['ristorante','Italy','Venice','Only in Venice does a restaurant put its front steps in the water.'],
+['hills','Germany','Black Forest','One quiet road, a few big-roofed farmhouses and hills just waking up after winter.'],
+['heather','Slovakia','Bratislava','A pot of heather found the last of the sun before I did.'],
+['tree','Germany','On the road to Würzburg','Everything outside the window was rushing past, and for one second this tree stood still.'],
+['flame','Quiet moments','Flame','May this flame carry away the old, and may its light guide us into a new beginning.'],
+['lily','Quiet moments','Peace lily','No loud colours, no fuss, just a little light held inside a single white curve.',.667],
+['seedlings','Quiet moments','Seedlings','Childhood, or a seed stepping into its next phase. All it asks for is a little sun and a gentle shower of water.'],
+['eve','Quiet moments','Christmas Eve','A row of strangers, a string of little lights, and everyone watching the same sky turn gold.']
+];
+const $=i=>document.getElementById(i),at=n=>P.findIndex(p=>p[0]===n);
+const places=['All',...new Set(P.map(p=>p[1]).filter(c=>c!=='Quiet moments')),'Quiet moments'];
+let pick='All',list=P,cur=0;
+$('tabs').innerHTML=places.map(c=>`<button aria-pressed="${c==='All'}" data-c="${c}">${c}</button>`).join('');
+const wall=()=>{list=pick==='All'?P:P.filter(p=>p[1]===pick);
+$('wall').innerHTML=list.map(([n,c,w,,r=1.5])=>`<a href="#photo-${n}" style="--r:${r}"${r<1?' data-tall':''}><img loading="lazy" src="img/${n}-s.jpg" alt="${w}${c==='Quiet moments'?'':', '+c}"></a>`).join('')};
+wall();
+$('tabs').onclick=e=>{const c=e.target.dataset.c;if(!c)return;pick=c;document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));wall()};
+$('tales').innerHTML=['dome','locks','bicycle','grandcanal'].map(n=>{const p=P[at(n)];return `<article><a href="#photo-${n}"><img loading="lazy" src="img/${n}.jpg" width="1800" height="1200" alt="${p[2]}"></a><div><h3>${p[2]}</h3><p class="en">${p[3]}</p></div></article>`}).join('');
+const box=$('box');
+const show=p=>{cur=p;$('bi').src=`img/${p[0]}.jpg`;$('bi').alt=p[2];$('bt').textContent=p[2]+(p[1]==='Quiet moments'?'':', '+p[1]);$('be').textContent=p[3];if(!box.open)box.showModal();box.scrollTop=0};
+const route=()=>{const m=location.hash.match(/^#photo-(\w+)$/),i=m?at(m[1]):-1;if(i>-1){if(!list.includes(P[i]))list=P;show(P[i])}else if(box.open)box.close()};
+const step=d=>{const i=(list.indexOf(cur)+d+list.length)%list.length;history.replaceState(null,'','#photo-'+list[i][0]);show(list[i])};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('shut').onclick=()=>box.close();
+box.addEventListener('close',()=>{if(location.hash.startsWith('#photo-'))history.replaceState(null,'','#photos')});
+box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>

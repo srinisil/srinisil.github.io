@@ -1,0 +1,10 @@
+Upload pictures here and they appear on the site in a minute or two.
+
+Name each file like this:
+Country - Place - Caption.jpg
+
+Example:
+Italy - Venice - Last light on the water.jpg
+
+A new country gets its own button on the site.
+Leave out the caption if you don't want one: Italy - Venice.jpg
